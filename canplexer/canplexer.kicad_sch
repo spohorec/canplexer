@@ -752,6 +752,108 @@
 		)
 	)
 	(sheet
+		(at 231.14 97.79)
+		(size 31.75 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "04b80123-f5e1-40b8-adcc-9aee0f48af03")
+		(property "Sheetname" "Multiplexer2"
+			(at 231.14 97.0784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "multiplexer.kicad_sch"
+			(at 231.14 109.8046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 262.89 100.33 0)
+			(uuid "20e97809-3292-407e-a08e-5fd87f8376cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" input
+			(at 262.89 102.87 0)
+			(uuid "b4ef9677-479f-41f6-8d0f-909c2ee07102")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR{A0,A1,A2,A3}" input
+			(at 231.14 104.14 180)
+			(uuid "4586ccda-708a-4e68-b0ce-cd413e9602d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 262.89 105.41 0)
+			(uuid "3a91c75d-ea70-4b0e-b21e-c209d16e08fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C{SDA, SCL}" input
+			(at 231.14 101.6 180)
+			(uuid "d66f0ad1-96f2-418b-9f7b-e26860760cdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 231.14 106.68 180)
+			(uuid "fb1e209b-8c1b-4fe5-8b19-b2bcb4bbe8b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 230.505 50.165)
 		(size 31.75 11.43)
 		(exclude_from_sim no)
@@ -891,6 +993,108 @@
 			(project "canplexer"
 				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 231.14 73.66)
+		(size 31.75 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "93de4e7f-c361-4791-bc70-8b8f18effbbc")
+		(property "Sheetname" "Multiplexer1"
+			(at 231.14 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "multiplexer.kicad_sch"
+			(at 231.14 85.6746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 262.89 76.2 0)
+			(uuid "97d14ef6-cb86-4a53-9bcd-a9bae9c86ec3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" input
+			(at 262.89 78.74 0)
+			(uuid "f0e2519c-d81c-4846-af5f-0bf4eebc3e22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR{A0,A1,A2,A3}" input
+			(at 231.14 80.01 180)
+			(uuid "8dcfbdb5-25cb-4b72-9608-7b8c7fb3d838")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 262.89 81.28 0)
+			(uuid "27d29f5b-ee79-4f17-b2b3-75d9e5da0a74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C{SDA, SCL}" input
+			(at 231.14 77.47 180)
+			(uuid "efcc19cf-9b25-4799-abb6-9ebf0bf193ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 231.14 82.55 180)
+			(uuid "78f4da20-0475-4c24-b18c-ae6d7b941af3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(page "6")
 				)
 			)
 		)

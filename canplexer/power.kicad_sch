@@ -4,6 +4,11 @@
 	(generator_version "9.0")
 	(uuid "18814b54-4ddb-41eb-a102-d1be866a07b6")
 	(paper "A4")
+	(title_block
+		(title "Power")
+		(date "2025-08-09")
+		(rev "1.0")
+	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack_MountingPin"
 			(pin_names
@@ -398,6 +403,130 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:Jumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -583,7 +712,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://recom-power.com/pdf/Innoline/R-78K-0.5.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -720,10 +849,602 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 19.685 140.335)
+		(end 118.11 190.5)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 63d994e9-affe-44b8-9562-6e674978580c)
+	)
+	(rectangle
+		(start 19.685 85.09)
+		(end 101.6 131.445)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid db02e408-cdf5-495c-838e-24c15d2eb3cc)
+	)
+	(text "Want to avoid having\nto buy a larger package \nresistor. So, double up\nto avoid hitting the\nwattage limit of 0603."
+		(exclude_from_sim no)
+		(at 37.338 176.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "06ca9cea-f728-4b66-9994-45e541a23a20")
+	)
+	(text "External Power Input"
+		(exclude_from_sim no)
+		(at 31.242 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "65a5b785-4b0e-47ec-a7d9-15b15551099a")
+	)
+	(text "Power designators for ERC"
+		(exclude_from_sim no)
+		(at 61.722 61.468 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70bd4bd2-625b-4f58-9f11-94db48feaab5")
+	)
+	(text "Power LEDs"
+		(exclude_from_sim no)
+		(at 28.448 143.256 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8626748e-2d87-4334-b24b-201d155d1574")
+	)
+	(text "With daisy-chained boards, the intention is that one board is \nsupplied with an external 12V brick and the rest are supplied \nvia the CAN bus connector. Make a jumper for the external power \nsupply to try to prevent inadvertantly plugging multiple \nexternal supplies into the bus."
+		(exclude_from_sim no)
+		(at 27.178 99.314 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "872d20bd-dbce-4596-8e2e-cc67fb53cf98")
+	)
+	(text "Assuming lower end Vf=2.1V for a green LED. Design for If=10mA.\n\n12V LED: (12-2.1V)/10mA = 1kOhm. ~0.1W\n3.3V LED: (3.3-2.1V)/10mA = 120Ohm. ~0.012W\n"
+		(exclude_from_sim no)
+		(at 45.212 153.416 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ab842ef-a174-4251-977e-b484aacf8161")
+	)
+	(junction
+		(at 60.96 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56888b2d-fe6f-478c-8082-801df2fd746d")
+	)
+	(junction
+		(at 60.96 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b011766c-81c4-4ab6-8fcd-6d7ed30a9c90")
+	)
+	(wire
+		(pts
+			(xy 57.15 172.72) (xy 60.96 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04e3d4b1-811c-414e-a540-061f3d030994")
+	)
+	(wire
+		(pts
+			(xy 44.45 115.57) (xy 48.26 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d227be0-96ff-4d2d-ba09-9161c4ed3dcf")
+	)
+	(wire
+		(pts
+			(xy 60.96 172.72) (xy 64.77 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1419b6aa-de04-43b7-a8f7-c8dfce76bab2")
+	)
+	(wire
+		(pts
+			(xy 60.96 172.72) (xy 60.96 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb44ddb-5345-4ef2-93a1-4c5493be9560")
+	)
+	(wire
+		(pts
+			(xy 60.96 182.88) (xy 60.96 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38b6b85d-415f-4eba-9883-e9b4ebfb4db2")
+	)
+	(wire
+		(pts
+			(xy 93.98 120.65) (xy 87.63 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ea3ebb1-0630-4f56-80d9-61222da96646")
+	)
+	(wire
+		(pts
+			(xy 205.74 105.41) (xy 209.55 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "507de65b-fe2f-4b44-b2fa-89ca03f39bdf")
+	)
+	(wire
+		(pts
+			(xy 205.74 107.95) (xy 209.55 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527f13c0-6243-437e-b0dd-5fb4acfb5f61")
+	)
+	(wire
+		(pts
+			(xy 54.61 55.88) (xy 58.42 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55cd4da8-6e36-469b-9d08-ea868f2112b4")
+	)
+	(wire
+		(pts
+			(xy 205.74 102.87) (xy 209.55 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "889a44f5-e724-46b7-af02-c4f099d96c7d")
+	)
+	(wire
+		(pts
+			(xy 54.61 50.8) (xy 58.42 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "929bbb85-88e5-42d8-9a20-1e9385d9440c")
+	)
+	(wire
+		(pts
+			(xy 54.61 53.34) (xy 58.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94e02083-2d3b-4dc2-b19d-732dd3de1583")
+	)
+	(wire
+		(pts
+			(xy 95.25 172.72) (xy 95.25 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96049655-3a09-43b3-b440-1bddbca647d0")
+	)
+	(wire
+		(pts
+			(xy 73.66 120.65) (xy 77.47 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a26dcacd-2dc4-433d-b8e7-610f73cafbf8")
+	)
+	(wire
+		(pts
+			(xy 60.96 180.34) (xy 57.15 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b49613aa-93da-44eb-b35b-987672f744ff")
+	)
+	(wire
+		(pts
+			(xy 60.96 180.34) (xy 64.77 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9ab7308-17ef-4c11-aa27-6dc1e298d716")
+	)
+	(wire
+		(pts
+			(xy 44.45 120.65) (xy 48.26 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a8e307-2da1-4c98-b10b-057da7bb9a57")
+	)
+	(wire
+		(pts
+			(xy 177.8 109.22) (xy 179.07 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caaee3f5-b486-4309-aba3-082de04ce599")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 179.07 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7880f66-b9c3-44f5-a047-c09bd26afe5d")
+	)
+	(label "3V3"
+		(at 205.74 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a60a5fb-25c7-491f-a31e-7b95e61426d2")
+	)
+	(label "GND"
+		(at 205.74 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "100a0fb6-5ef5-479e-809f-c0dd4342901b")
+	)
+	(label "3V3"
+		(at 95.25 163.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "177dbafe-2b84-4eae-8690-476466566d69")
+	)
+	(label "12V_EXT"
+		(at 73.66 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "21fe12ce-490b-4ad0-860e-507108d4a2f8")
+	)
+	(label "12V"
+		(at 60.96 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46ee6eed-ea57-4636-80c1-39ab2f8e002a")
+	)
+	(label "GND"
+		(at 54.61 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6469b060-9f61-451a-ad4e-a030edba2053")
+	)
+	(label "12V"
+		(at 205.74 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6fb3b860-ae90-4020-8969-77bb32c2735e")
+	)
+	(label "3V3"
+		(at 179.07 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b8b0784-ea89-4e6d-b66b-e0349a32dfd9")
+	)
+	(label "GND"
+		(at 60.96 182.88 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88b8f995-9595-48d1-8439-4c56e4b897e7")
+	)
+	(label "12V_EXT"
+		(at 48.26 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94d70fb7-556c-4c1d-a1b4-23292d46dca7")
+	)
+	(label "GND"
+		(at 179.07 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c9c842d-1e5f-4320-9cae-f92d65f7a06d")
+	)
+	(label "3V3"
+		(at 54.61 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af67de37-26e4-4726-9c68-644b1361a747")
+	)
+	(label "GND"
+		(at 95.25 180.34 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b619d20f-d36f-428f-be28-d49d3605c616")
+	)
+	(label "12V"
+		(at 147.32 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ccfe79ff-5404-4366-bf77-75d4888ce7b5")
+	)
+	(label "12V"
+		(at 93.98 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d95b87b4-e3bb-4739-ae3b-942b9bb7653f")
+	)
+	(label "GND"
+		(at 48.26 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eed43b1a-0641-4119-82d4-2176df50994d")
+	)
+	(label "12V"
+		(at 54.61 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f859d003-1929-4c45-9ae9-93b0c8153863")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 209.55 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d6fd3bb-4af2-4c38-a65e-9bad7dd51663")
+	)
+	(hierarchical_label "12V"
+		(shape output)
+		(at 209.55 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f311f10-2eac-4d7d-bc0d-981869bcaff4")
+	)
+	(hierarchical_label "3V3"
+		(shape output)
+		(at 209.55 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc7eb2cc-8457-4232-a97f-82a527bce0ca")
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 171.45 95.25 90)
+		(at 95.25 167.64 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -732,7 +1453,7 @@
 		(fields_autoplaced yes)
 		(uuid "14131746-19dc-4ffe-9260-212f21480918")
 		(property "Reference" "D2"
-			(at 175.26 95.5674 90)
+			(at 99.06 167.9574 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -740,8 +1461,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
-			(at 175.26 98.1074 90)
+		(property "Value" "Green LED"
+			(at 99.06 170.4974 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -749,8 +1470,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 171.45 95.25 0)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 95.25 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -759,7 +1480,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 171.45 95.25 0)
+			(at 95.25 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -768,7 +1489,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 171.45 95.25 0)
+			(at 95.25 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -793,7 +1514,7 @@
 	)
 	(symbol
 		(lib_id "Spocky_Power:R-78K3.3-0.5")
-		(at 143.51 73.66 0)
+		(at 162.56 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -802,7 +1523,7 @@
 		(fields_autoplaced yes)
 		(uuid "240976f1-e015-4dcb-88af-c919453344c2")
 		(property "Reference" "PS1"
-			(at 143.51 63.5 0)
+			(at 162.56 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -810,7 +1531,7 @@
 			)
 		)
 		(property "Value" "R-78K3.3-0.5"
-			(at 143.51 66.04 0)
+			(at 162.56 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -818,7 +1539,7 @@
 			)
 		)
 		(property "Footprint" "Spocky_Power:CONV_R-78K3.3-0.5"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -827,8 +1548,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 143.51 73.66 0)
+		(property "Datasheet" "https://recom-power.com/pdf/Innoline/R-78K-0.5.pdf"
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -837,7 +1558,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -846,7 +1567,7 @@
 			)
 		)
 		(property "PARTREV" "0/2023"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -856,7 +1577,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" "R-78K5.0-1.0"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -866,7 +1587,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Recom Power"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -876,7 +1597,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.7mm"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -886,7 +1607,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 143.51 73.66 0)
+			(at 162.56 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -914,33 +1635,35 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 99.06 48.26 0)
+		(lib_id "power:PWR_FLAG")
+		(at 58.42 53.34 270)
 		(unit 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6986ab96-39d0-417d-a121-1c689116ce53")
-		(property "Reference" "JP2"
-			(at 99.06 41.91 0)
+		(uuid "4441301b-2d92-414f-be1d-6e3c3e64d919")
+		(property "Reference" "#FLG02"
+			(at 60.325 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Value" "Jumper_2_Open"
-			(at 99.06 44.45 0)
+		(property "Value" "PWR_FLAG"
+			(at 62.23 53.3399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 48.26 0)
+			(at 58.42 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -949,7 +1672,345 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 48.26 0)
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "abbd2be4-689e-43d8-b7c8-c4326995ce6e")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 58.42 50.8 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "449d24fb-f5c8-486c-abac-b8a6353f7f45")
+		(property "Reference" "#FLG01"
+			(at 60.325 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 62.23 50.7999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 58.42 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "017f8a82-6533-48eb-992d-a0d30d3efc37")
+		)
+		(instances
+			(project ""
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 176.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e11e8af-272f-4034-8166-af6b53a5ab8b")
+		(property "Reference" "R3"
+			(at 97.79 175.2599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120"
+			(at 97.79 177.7999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 93.472 176.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "59be3a13-f196-49ba-8e03-de59690bd34a")
+		)
+		(pin "1"
+			(uuid "2b714ba0-fc1d-4764-951e-84fb37f06af7")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 64.77 176.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f3cee35-eee8-4169-b43a-5d23aca227dc")
+		(property "Reference" "R2"
+			(at 67.31 175.2599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2k"
+			(at 67.31 177.7999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 62.992 176.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 64.77 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 64.77 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "693fd327-2f09-4d23-9d6f-4719e838c5b6")
+		)
+		(pin "1"
+			(uuid "5c8ee35f-df57-4a63-abf8-286e12b0b458")
+		)
+		(instances
+			(project ""
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 58.42 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60bf3b7f-4d0d-4d99-ba62-41cb68cabeb4")
+		(property "Reference" "#FLG03"
+			(at 60.325 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 62.23 55.8799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 58.42 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 58.42 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "64d1e14a-5895-42d7-8375-59c4241c98fd")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 82.55 120.65 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6986ab96-39d0-417d-a121-1c689116ce53")
+		(property "Reference" "JP1"
+			(at 82.55 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 82.55 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 82.55 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 82.55 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -958,7 +2019,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
-			(at 99.06 48.26 0)
+			(at 82.55 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -975,7 +2036,7 @@
 		(instances
 			(project ""
 				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -983,7 +2044,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_MountingPin")
-		(at 74.93 87.63 0)
+		(at 36.83 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -991,8 +2052,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71597d80-95a7-4b31-8f98-7d38e3580799")
-		(property "Reference" "J7"
-			(at 74.93 78.74 0)
+		(property "Reference" "J2"
+			(at 36.83 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1000,7 +2061,7 @@
 			)
 		)
 		(property "Value" "Barrel_Jack_MountingPin"
-			(at 74.93 81.28 0)
+			(at 36.83 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1008,7 +2069,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 88.646 0)
+			(at 38.1 119.126 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1017,7 +2078,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 76.2 88.646 0)
+			(at 38.1 119.126 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1026,7 +2087,7 @@
 			)
 		)
 		(property "Description" "DC Barrel Jack with a mounting pin"
-			(at 74.93 87.63 0)
+			(at 36.83 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1046,42 +2107,42 @@
 		(instances
 			(project ""
 				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
-					(reference "J7")
+					(reference "J2")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 109.22 93.98 90)
+		(lib_id "Device:R")
+		(at 57.15 176.53 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a7870175-1290-4c8a-8586-cf22fb70a3ac")
-		(property "Reference" "D1"
-			(at 113.03 94.2974 90)
+		(uuid "a2e9b3a7-e1d5-4096-bd45-77c552eefde9")
+		(property "Reference" "R1"
+			(at 54.61 175.2599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "LED"
-			(at 113.03 96.8374 90)
+		(property "Value" "2k"
+			(at 54.61 177.7999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 93.98 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.928 176.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1090,7 +2151,77 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 109.22 93.98 0)
+			(at 57.15 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 57.15 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "30815008-5668-4b74-ba97-79902a172a55")
+		)
+		(pin "1"
+			(uuid "5ec08799-a113-47a7-a6db-5ca19d596fc9")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498/85020b51-963d-4983-bc8a-720465d3b0b9"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 60.96 167.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7870175-1290-4c8a-8586-cf22fb70a3ac")
+		(property "Reference" "D1"
+			(at 64.77 167.9574 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Green LED"
+			(at 64.77 170.4974 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 60.96 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1099,7 +2230,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 109.22 93.98 0)
+			(at 60.96 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)

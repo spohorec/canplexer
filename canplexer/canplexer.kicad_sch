@@ -752,8 +752,8 @@
 		)
 	)
 	(sheet
-		(at 209.55 52.07)
-		(size 31.75 10.16)
+		(at 230.505 50.165)
+		(size 31.75 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -768,7 +768,7 @@
 		)
 		(uuid "36551184-c9d2-4898-b2ad-d421b2d4ab21")
 		(property "Sheetname" "Multiplexer"
-			(at 209.55 51.3584 0)
+			(at 230.505 49.4534 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -777,12 +777,72 @@
 			)
 		)
 		(property "Sheetfile" "multiplexer.kicad_sch"
-			(at 209.55 62.8146 0)
+			(at 230.505 62.1796 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 262.255 52.705 0)
+			(uuid "de85d4e3-d2cc-459f-93e2-ee3c9bc628af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" input
+			(at 262.255 55.245 0)
+			(uuid "1779be14-b174-408f-8fcb-04b1a2b7490f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR{A0,A1,A2,A3}" input
+			(at 230.505 56.515 180)
+			(uuid "b5c4fe6d-6110-49af-bb2e-d4dbca548a01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 262.255 57.785 0)
+			(uuid "549bb4f4-643a-436c-becd-168e7e778ac4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C{SDA, SCL}" input
+			(at 230.505 53.975 180)
+			(uuid "c48d100b-f341-42b2-bc52-ed800bfa6437")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 230.505 59.055 180)
+			(uuid "78daf48e-1c6d-4acb-afb6-1af0d1e18d4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -794,7 +854,7 @@
 		)
 	)
 	(sheet
-		(at 199.39 83.82)
+		(at 121.92 24.13)
 		(size 43.18 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -810,7 +870,7 @@
 		)
 		(uuid "85020b51-963d-4983-bc8a-720465d3b0b9")
 		(property "Sheetname" "Power"
-			(at 199.39 83.1084 0)
+			(at 121.92 23.4184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -819,7 +879,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 199.39 99.6446 0)
+			(at 121.92 39.9546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -836,7 +896,7 @@
 		)
 	)
 	(sheet
-		(at 194.31 119.38)
+		(at 116.84 59.69)
 		(size 52.07 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -852,7 +912,7 @@
 		)
 		(uuid "c7268a28-6ff8-4e27-84ed-ca68df0f970f")
 		(property "Sheetname" "MCU"
-			(at 194.31 118.6684 0)
+			(at 116.84 58.9784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -861,7 +921,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 194.31 132.6646 0)
+			(at 116.84 72.9746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -870,7 +930,7 @@
 			)
 		)
 		(property "Field2" ""
-			(at 194.31 119.38 0)
+			(at 116.84 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)

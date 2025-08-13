@@ -1,0 +1,28 @@
+Comment,Designator,Footprint,LCSC
+ASE-xxxMHz,Y1,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,C6277872
+TLC59108xPW,"U2,U3,U4",Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,C130031
+TCAN337,U5,Package_TO_SOT_SMD:SOT-23-8_Handsoldering,C2671619
+STM32F072CBTx,U1,Package_QFP:LQFP-48_7x7mm_P0.5mm,C81720
+150,"R28,R30,R32",Resistor_SMD:R_0603_1608Metric,C22808
+5.1k,"R16,R17",Resistor_SMD:R_0603_1608Metric,C23186
+120,"R15,R22,R23,R36",Resistor_SMD:R_0603_1608Metric,C22787
+2k,"R13,R14",Resistor_SMD:R_0603_1608Metric,C22975
+10k,"R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12,R18,R19,R24,R25,R26,R34,R35",Resistor_SMD:R_0603_1608Metric,C25804
+82k,R21,Resistor_SMD:R_0603_1608Metric,C23254
+33k,R20,Resistor_SMD:R_0603_1608Metric,C4216
+USB_C_Receptacle_USB2.0_16P,J1,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C393939
+Green LED,"D1,D2,D3,D4",LED_SMD:LED_0805_2012Metric,C5875740
+4.7u,"C4,C7",Capacitor_SMD:C_0805_2012Metric,C277499
+0.1u,"C3,C5,C6,C9,C10,C11,C12",Capacitor_SMD:C_0603_1608Metric,C277502
+10nF,"C1,C8",Capacitor_SMD:C_0603_1608Metric,C58456
+1u,C2,Capacitor_SMD:C_0805_2012Metric,C91185
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+ ,,,

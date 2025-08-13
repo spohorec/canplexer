@@ -4,34 +4,40 @@
 	(generator_version "9.0")
 	(uuid "1646b5e8-10a0-4b08-8dc1-93ac17df8498")
 	(paper "A4")
+	(title_block
+		(title "Canplexer")
+		(date "2025-08-10")
+		(rev "1.0")
+	)
 	(lib_symbols
-		(symbol "Connector:RJ45"
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J"
-				(at -5.08 13.97 0)
+			(property "Reference" "R"
+				(at 2.032 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Value" "RJ45"
-				(at 2.54 13.97 0)
+			(property "Value" "R"
+				(at 0 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0.635 90)
+				(at -1.778 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -40,15 +46,6 @@
 				)
 			)
 			(property "Datasheet" "~"
-				(at 0 0.635 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -57,7 +54,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "8P8C RJ socket connector"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -66,7 +63,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "8P8C* RJ31* RJ32* RJ33* RJ34* RJ35* RJ41* RJ45* RJ49* RJ61*"
+			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -75,259 +72,32 @@
 					(hide yes)
 				)
 			)
-			(symbol "RJ45_0_1"
-				(polyline
-					(pts
-						(xy -6.35 1.905) (xy -5.08 1.905) (xy -5.08 1.905)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
+					(hide yes)
 				)
-				(polyline
-					(pts
-						(xy -6.35 0.635) (xy -5.08 0.635) (xy -5.08 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -0.635) (xy -5.08 -0.635) (xy -5.08 -0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -1.905) (xy -5.08 -1.905) (xy -5.08 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -3.175) (xy -5.08 -3.175) (xy -5.08 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.35 -4.445) (xy -6.35 6.985) (xy 3.81 6.985) (xy 3.81 4.445) (xy 5.08 4.445) (xy 5.08 3.175)
-						(xy 6.35 3.175) (xy 6.35 -0.635) (xy 5.08 -0.635) (xy 5.08 -1.905) (xy 3.81 -1.905) (xy 3.81 -4.445)
-						(xy -6.35 -4.445) (xy -6.35 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 5.715) (xy -6.35 5.715)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 4.445) (xy -6.35 4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 3.175) (xy -6.35 3.175) (xy -6.35 3.175)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "R_0_1"
 				(rectangle
-					(start 7.62 12.7)
-					(end -7.62 -10.16)
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 			)
-			(symbol "RJ45_1_1"
+			(symbol "R_1_1"
 				(pin passive line
-					(at 10.16 10.16 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 7.62 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -7.62 180)
-					(length 2.54)
+					(at 0 3.81 270)
+					(length 1.27)
 					(name "~"
 						(effects
 							(font
@@ -343,42 +113,51 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Interface_CAN_LIN:TCAN330"
-			(exclude_from_sim no)
-			(in_bom yes)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
 			(on_board yes)
-			(property "Reference" "U"
-				(at -10.16 8.89 0)
+			(property "Reference" "H"
+				(at 0 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "TCAN330"
-				(at 2.54 8.89 0)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at 0 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -387,7 +166,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, silent mode, shutdown mode, SOT-23-8/SOIC-8"
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -396,7 +175,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "High-Speed CAN Transceiver"
+			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
 				(effects
 					(font
@@ -405,7 +184,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "*TSOT?23* *SOIC*3.9x4.9mm*P1.27mm*"
+			(property "ki_keywords" "mounting hole"
 				(at 0 0 0)
 				(effects
 					(font
@@ -414,285 +193,1106 @@
 					(hide yes)
 				)
 			)
-			(symbol "TCAN330_0_1"
-				(rectangle
-					(start -10.16 7.62)
-					(end 10.16 -7.62)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
 					(stroke
-						(width 0.254)
+						(width 1.27)
 						(type default)
 					)
 					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TCAN330_1_1"
-				(pin input line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "TXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin tri_state line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "RXD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "SHDN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+						(type none)
 					)
 				)
 			)
 			(embedded_fonts no)
 		)
 	)
-	(symbol
-		(lib_id "Interface_CAN_LIN:TCAN330")
-		(at 100.33 91.44 0)
-		(mirror y)
-		(unit 1)
+	(bus_alias ""
+		(members)
+	)
+	(bus_alias "CAN"
+		(members "RX" "TX")
+	)
+	(bus_alias "I2C"
+		(members "SCL" "SDA")
+	)
+	(rectangle
+		(start 196.7821 32.8221)
+		(end 271.0771 74.0971)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 06dfac47-5a01-43d0-9233-6547f3769191)
+	)
+	(rectangle
+		(start 196.746 76.2749)
+		(end 271.041 117.5499)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid c233078a-63d8-4291-8578-373f0d7e5911)
+	)
+	(rectangle
+		(start 196.85 120.015)
+		(end 271.145 161.29)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid d4da820d-eb7a-4bb6-aa60-9d4f18f60e9b)
+	)
+	(text "Multiplexer 2"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "89fc596a-c8ce-47ce-a7a9-985b1ad50635")
-		(property "Reference" "U1"
-			(at 98.1867 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(at 204.47 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
-		(property "Value" "TCAN330"
-			(at 98.1867 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(uuid "0866a5f4-5824-4b9f-875c-cdf181725c85")
+	)
+	(text "I2C Address: 0x40"
+		(exclude_from_sim no)
+		(at 209.55 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
-		(property "Footprint" ""
-			(at 100.33 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
+		(uuid "0dfeff7d-0b2d-47b9-994f-0936b0a097eb")
+	)
+	(text "I2C Address: 0x42"
+		(exclude_from_sim no)
+		(at 209.55 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
-			(at 100.33 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(uuid "17ced17c-993d-49ab-8940-f06994acfba6")
+	)
+	(text "Multiplexer 3"
+		(exclude_from_sim no)
+		(at 204.47 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
-		(property "Description" "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, silent mode, shutdown mode, SOT-23-8/SOIC-8"
-			(at 100.33 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(uuid "4b5a7f8c-1f06-475c-af11-293ef301a3e1")
+	)
+	(text "I2C Address: 0x41"
+		(exclude_from_sim no)
+		(at 209.55 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
-		(pin "5"
-			(uuid "337f92ec-90a3-4812-b50b-9323a67a1c03")
-		)
-		(pin "8"
-			(uuid "06d6f794-4ae1-4063-afef-e42bc14adf89")
-		)
-		(pin "3"
-			(uuid "6c2ce840-1f1d-49d6-8635-58f5c0b99a02")
-		)
-		(pin "2"
-			(uuid "0866c623-0d4c-452b-8533-9802e6850c71")
-		)
-		(pin "7"
-			(uuid "440106b2-3d08-4403-832b-7473d5212a37")
-		)
-		(pin "6"
-			(uuid "200289e2-4495-4aeb-b3cc-a250fb68cf29")
-		)
-		(pin "4"
-			(uuid "0f2e8d6f-adfe-4ceb-8ff1-e3b0e3b8c834")
-		)
-		(pin "1"
-			(uuid "e24e9c72-9092-4638-ad71-f92999612ed6")
-		)
-		(instances
-			(project ""
-				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
-					(reference "U1")
-					(unit 1)
-				)
+		(uuid "b12b0807-df83-45c4-8bdd-e58eaa890e0c")
+	)
+	(text "Multiplexer 1"
+		(exclude_from_sim no)
+		(at 204.47 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
 		)
+		(uuid "ff94a03f-0eab-4510-90e4-8322e335e4d8")
+	)
+	(wire
+		(pts
+			(xy 154.94 92.71) (xy 156.21 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "000c05a6-5f48-4b35-b44f-5a36b11f5a26")
+	)
+	(wire
+		(pts
+			(xy 58.42 109.22) (xy 55.88 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01709740-4578-4088-a1bb-6f85c20e7904")
+	)
+	(wire
+		(pts
+			(xy 259.08 41.91) (xy 262.89 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09aea994-d2ae-407d-b72d-23a53fb0f9fc")
+	)
+	(wire
+		(pts
+			(xy 257.81 86.36) (xy 261.62 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b243d19-0501-4367-9905-1b7d09efd6a6")
+	)
+	(wire
+		(pts
+			(xy 55.88 104.14) (xy 58.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b475f20-bf76-4cf2-910d-d221d1175aae")
+	)
+	(wire
+		(pts
+			(xy 58.42 106.68) (xy 55.88 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c446cd6-422b-4d09-9f14-74330cc8c768")
+	)
+	(wire
+		(pts
+			(xy 121.92 81.28) (xy 118.11 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329126f0-cfb4-401e-9b3f-3f5cf9a2d960")
+	)
+	(wire
+		(pts
+			(xy 80.01 77.47) (xy 83.82 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3719c79f-7bf5-47f2-963d-9b55972e470c")
+	)
+	(wire
+		(pts
+			(xy 259.08 44.45) (xy 262.89 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "377de6ae-b4df-4c9f-8ca0-8e4b8241bd37")
+	)
+	(wire
+		(pts
+			(xy 226.06 90.17) (xy 223.52 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b38e9b8-d5ee-4e74-86df-aa0f08ce08a5")
+	)
+	(bus
+		(pts
+			(xy 81.28 105.41) (xy 83.82 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4081208e-cca4-42c4-ad0a-25bd05d0f4ce")
+	)
+	(wire
+		(pts
+			(xy 80.01 82.55) (xy 83.82 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4535dda1-058a-4038-af31-090295aab039")
+	)
+	(wire
+		(pts
+			(xy 257.81 91.44) (xy 261.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45f66e1a-9df1-4ccb-a66c-26be8288467a")
+	)
+	(wire
+		(pts
+			(xy 260.35 109.22) (xy 260.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4838ad6c-424b-4d11-b53c-3f4136284c53")
+	)
+	(wire
+		(pts
+			(xy 257.81 134.62) (xy 261.62 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0ff82e-8797-476d-a0ab-f2913de7690a")
+	)
+	(bus
+		(pts
+			(xy 223.52 93.98) (xy 226.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611717b3-45c7-44ab-ba45-e7663b057c29")
+	)
+	(wire
+		(pts
+			(xy 257.81 129.54) (xy 261.62 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62e0fb07-49bd-461d-89ff-86f6ddf1f089")
+	)
+	(wire
+		(pts
+			(xy 119.38 107.95) (xy 121.92 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e4bf10-e0c2-4bdb-96bb-7f0b085e4220")
+	)
+	(bus
+		(pts
+			(xy 154.94 85.09) (xy 156.21 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a57fecd-c0d3-477a-98d0-c2fab616df8a")
+	)
+	(bus
+		(pts
+			(xy 223.52 86.36) (xy 226.06 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e21e09b-2359-469a-809e-5ec5f7cfa015")
+	)
+	(wire
+		(pts
+			(xy 80.01 80.01) (xy 83.82 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7729aca1-9cab-46e6-8e5e-0cc5bbc6c17e")
+	)
+	(wire
+		(pts
+			(xy 257.81 132.08) (xy 261.62 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c6e1c78-115c-43db-8499-553528a2cbcf")
+	)
+	(wire
+		(pts
+			(xy 227.33 45.72) (xy 224.79 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "800421b5-7058-445e-8865-a486d0274718")
+	)
+	(wire
+		(pts
+			(xy 81.28 114.3) (xy 83.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c1dc44-54bc-4d46-a6c5-30d8c494dbc1")
+	)
+	(bus
+		(pts
+			(xy 223.52 137.16) (xy 226.06 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b913ca8-8d61-4299-a81e-7ca4e4427cc1")
+	)
+	(wire
+		(pts
+			(xy 119.38 110.49) (xy 121.92 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e5aa28e-7499-4a83-bd3a-e308d5c448c5")
+	)
+	(bus
+		(pts
+			(xy 119.38 105.41) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1c99bc-0b4a-420d-b4c3-a7fbc2050722")
+	)
+	(bus
+		(pts
+			(xy 224.79 41.91) (xy 227.33 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933804c4-2424-4bef-94f4-004c4af297aa")
+	)
+	(wire
+		(pts
+			(xy 259.08 46.99) (xy 262.89 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a89f9ae1-1010-4b6d-9e25-28ee0b54fd7b")
+	)
+	(bus
+		(pts
+			(xy 223.52 129.54) (xy 226.06 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a962bf64-93b1-40d2-95c8-f43faf00ed6b")
+	)
+	(bus
+		(pts
+			(xy 224.79 49.53) (xy 227.33 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c24b5622-c4b4-465c-ad52-53a44f922e00")
+	)
+	(wire
+		(pts
+			(xy 121.92 78.74) (xy 118.11 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46ae064-3936-4913-891d-b04db136e754")
+	)
+	(wire
+		(pts
+			(xy 81.28 111.76) (xy 83.82 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cece3726-fd83-4817-aae8-92c07381cc9b")
+	)
+	(wire
+		(pts
+			(xy 226.06 133.35) (xy 223.52 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db1ff25c-6dde-4d35-b855-82ae9abbc242")
+	)
+	(wire
+		(pts
+			(xy 248.92 153.67) (xy 248.92 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed4630d9-df5e-482c-a38d-e43f6403394b")
+	)
+	(wire
+		(pts
+			(xy 257.81 88.9) (xy 261.62 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2bc48a9-08e9-4575-abc8-601fdb482822")
+	)
+	(label "MULT2.A0"
+		(at 260.35 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02b36dd1-acac-4770-929a-2ffd4c0ee952")
+	)
+	(label "MULT2{A0,A1,A2,A3}"
+		(at 223.52 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02f548dd-0578-4cff-ba1c-41c46f34cb26")
+	)
+	(label "12V"
+		(at 55.88 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0466d745-b5fd-4d50-93c8-2e662c55b033")
+	)
+	(label "MULT3.A0"
+		(at 260.35 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "06426980-cca0-496c-bbc2-ec1f304b6925")
+	)
+	(label "MULT3{A0,A1,A2,A3}"
+		(at 223.52 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24c71b65-5a7d-4ef8-93d2-60111d828379")
+	)
+	(label "12V"
+		(at 261.62 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3245560f-7a94-4c04-8290-bf518aa0adcb")
+	)
+	(label "12V"
+		(at 262.89 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b2fe88e-9361-47d0-b463-7e69b9bf9cca")
+	)
+	(label "CAN{CAN}"
+		(at 119.38 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c4e4fd2-eea5-42c1-9881-af332b3b197f")
+	)
+	(label "3V3"
+		(at 118.11 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c9df016-e483-4055-9647-e2873c057d1b")
+	)
+	(label "GND"
+		(at 260.35 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ff07d73-6dd1-4c18-97d4-20b8950b3235")
+	)
+	(label "MULT2.A2"
+		(at 237.49 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "418f362f-7419-4f79-95d3-d3eb58629837")
+	)
+	(label "MULT3.A1"
+		(at 248.92 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "426a0d29-97cf-4b15-b20f-5b72d3f0043e")
+	)
+	(label "3V3"
+		(at 262.89 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44256684-0e35-458a-a221-43e81fe822c6")
+	)
+	(label "GND"
+		(at 227.33 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4bc3ece7-92c4-4fff-ad3a-863bd12f21f5")
+	)
+	(label "3V3"
+		(at 248.92 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53df165d-28a0-4dfd-a1b8-bdd7cf3f1144")
+	)
+	(label "I2C{I2C}"
+		(at 224.79 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "54efa7d4-4278-46c2-bb9f-1dca9bba6c85")
+	)
+	(label "3V3"
+		(at 261.62 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56d186a3-1a27-4fe5-afde-f7fb9f201d8e")
+	)
+	(label "~{MULTIPLEXER_RESET}"
+		(at 156.21 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6377cafb-fec8-432a-a735-bc93656069f7")
+	)
+	(label "~{MULTIPLEXER_RESET}"
+		(at 223.52 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ca9515d-c590-4faf-be64-9b3f7eb4d14c")
+	)
+	(label "I2C{I2C}"
+		(at 223.52 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d4fae1a-ef8d-49ce-863b-12d2cc7aa01a")
+	)
+	(label "12V"
+		(at 261.62 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75902468-aa27-46f3-b607-ce1a5a804883")
+	)
+	(label "3V3"
+		(at 83.82 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d28ef7b-370c-447a-85b7-f8b8092cbcdf")
+	)
+	(label "MULT3.A2"
+		(at 237.49 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8116ec5e-b253-4577-a713-6201aa4eaad5")
+	)
+	(label "GND"
+		(at 248.92 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8208f34f-30a4-48c0-96bb-65ac01527e3b")
+	)
+	(label "MULT3.A3"
+		(at 226.06 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84f5903e-76db-478a-8f58-e8f568d2462f")
+	)
+	(label "3V3"
+		(at 260.35 101.6 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8640ce7c-06a3-47c6-92fa-ad74073377c1")
+	)
+	(label "GND"
+		(at 261.62 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "864dc03f-7e98-491b-8f6d-f7d641acbeee")
+	)
+	(label "CAN_SILENT"
+		(at 83.82 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87234123-4477-43be-a6a4-708b5efa7be4")
+	)
+	(label "GND"
+		(at 226.06 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "887b4e61-d94c-4b42-8921-7c1798a7e638")
+	)
+	(label "GND"
+		(at 226.06 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "893cb608-c835-47f2-b1e3-f10e6c0b3566")
+	)
+	(label "CAN{CAN}"
+		(at 83.82 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "894d7ad1-f624-4be0-9abd-df97c5a5789b")
+	)
+	(label "12V"
+		(at 83.82 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "919533ca-1a08-4ed5-837b-d0498cc3d2ea")
+	)
+	(label "GND"
+		(at 250.19 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "96427b84-af97-42ff-aba9-d093f1585a3a")
+	)
+	(label "3V3"
+		(at 261.62 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96781713-d856-49d8-a31f-845fe11d3a6d")
+	)
+	(label "GND"
+		(at 237.49 109.22 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a995204-7b83-4404-b6fb-54d37c7e36e9")
+	)
+	(label "GND"
+		(at 55.88 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c7a0d7b-5027-4c09-badc-105a0f8eb6e7")
+	)
+	(label "~{MULTIPLEXER_RESET}"
+		(at 223.52 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c867174-16d0-4001-b9b3-32f50368ebb8")
+	)
+	(label "GND"
+		(at 261.62 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a06ffba8-b64a-441a-a254-e003daeb1ced")
+	)
+	(label "CAN_FAULT"
+		(at 119.38 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a397e481-9008-4d6c-9318-92c061cdb77e")
+	)
+	(label "3V3"
+		(at 55.88 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4c477c3-b13e-4f47-b514-d0f055be330d")
+	)
+	(label "GND"
+		(at 261.62 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa5a662a-4feb-4428-a268-d69665dfb01b")
+	)
+	(label "MULT2.A1"
+		(at 248.92 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b035ccde-c867-4e44-8ef7-ae43725a0e85")
+	)
+	(label "GND"
+		(at 262.89 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4e91996-d449-4a57-b220-f36af8537f73")
+	)
+	(label "MULT1.A2"
+		(at 238.76 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bb506678-602e-4b58-bc03-fd9dfd724a61")
+	)
+	(label "MULT2.A3"
+		(at 226.06 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bcea1feb-7b2b-452d-b604-6d419d72fda8")
+	)
+	(label "CAN_FAULT"
+		(at 83.82 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c738a4f6-b91a-4a62-8dfa-ee764aa10e17")
+	)
+	(label "CAN_SILENT"
+		(at 119.38 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7697bd2-6562-4c96-aac3-391b029cad2b")
+	)
+	(label "MULT1{A0,A1,A2,A3}"
+		(at 224.79 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d20c5295-85f9-4710-b6d7-054b3a2463f7")
+	)
+	(label "MULT1.A0"
+		(at 261.62 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d239a820-3b6b-48e8-a969-65b73ba91150")
+	)
+	(label "I2C{I2C}"
+		(at 223.52 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d2df9937-6e21-41b3-98a1-e10b8d1bc401")
+	)
+	(label "GND"
+		(at 237.49 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d860879e-f189-44ca-aad6-d7b88bcdadf2")
+	)
+	(label "GND"
+		(at 83.82 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db71d66e-3db5-482f-98f8-fe3725321c53")
+	)
+	(label "~{MULTIPLEXER_RESET}"
+		(at 224.79 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e2440eb7-ed2e-42e3-b979-ca753c50715a")
+	)
+	(label "MULT1.A1"
+		(at 250.19 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3e9cc8e-8d00-4773-a4cb-a54a9058c6a8")
+	)
+	(label "GND"
+		(at 238.76 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e87296c9-727f-4c56-abe3-bb5cf2e6969f")
+	)
+	(label "I2C{I2C}"
+		(at 156.21 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8e697d9-0d2b-4397-9e48-9b6c6a274cc8")
+	)
+	(label "MULT1.A3"
+		(at 227.33 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee6fe327-a04a-47c4-ad97-c224fc2a5784")
+	)
+	(label "GND"
+		(at 118.11 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eeb1b0c4-c9aa-4489-b9e1-77153782dd0e")
 	)
 	(symbol
-		(lib_id "Connector:RJ45")
-		(at 55.88 91.44 0)
+		(lib_id "Device:R")
+		(at 260.35 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fee2d1ca-b242-46b5-997a-07d4f56f7d4d")
-		(property "Reference" "J1"
-			(at 55.88 73.66 0)
+		(uuid "2c6005ee-796a-4a1a-8fe2-e449440ffb76")
+		(property "Reference" "R8"
+			(at 262.89 104.1399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "RJ45"
-			(at 55.88 76.2 0)
+		(property "Value" "10k"
+			(at 262.89 106.6799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 55.88 90.805 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 258.572 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -701,7 +1301,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 55.88 90.805 90)
+			(at 260.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -709,8 +1309,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
-			(at 55.88 91.44 0)
+		(property "Description" "Resistor"
+			(at 260.35 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -718,41 +1318,1193 @@
 				(hide yes)
 			)
 		)
-		(pin "7"
-			(uuid "3cd40cc3-61b7-41c9-8619-49edd2254d57")
-		)
-		(pin "6"
-			(uuid "b5269623-39f9-4ffe-937d-229f78ed85b6")
-		)
-		(pin "5"
-			(uuid "5360194d-2e62-48fe-b83b-d8f4b47b1997")
-		)
-		(pin "3"
-			(uuid "f8ba142f-76f0-4dd9-9e3d-4cb474ef107b")
-		)
-		(pin "8"
-			(uuid "663840a1-d87b-41ff-bb4e-ef1295efdea9")
-		)
-		(pin "4"
-			(uuid "6000066d-7d06-4752-ae9f-60eb0a2bb6ed")
-		)
-		(pin "1"
-			(uuid "e644d68f-ba13-4457-9460-bc3c463fca30")
+		(property "LCSC" "0"
+			(at 260.35 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "cd4ba79b-8af5-4ec1-822e-0a0955ec8639")
+			(uuid "e3baa1a6-a1f0-48ad-9c7d-794508eb2db9")
+		)
+		(pin "1"
+			(uuid "a0d55b59-dbb7-4c98-a25f-102ef65fa7a7")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 260.35 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "489ca97a-9175-4ae2-b2a6-66fb37f16931")
+		(property "Reference" "R12"
+			(at 262.89 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 262.89 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 258.572 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 260.35 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 260.35 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 260.35 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "851007da-4e5f-4e45-a958-3b75ebc0a309")
+		)
+		(pin "1"
+			(uuid "b792bfd3-238c-4bde-b24b-51abecec9565")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 237.49 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5214abfe-bd4f-4dd5-a8d2-4817b5309e46")
+		(property "Reference" "R10"
+			(at 240.03 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 240.03 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 235.712 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 237.49 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 237.49 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 237.49 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cab45dc6-4e26-4e53-8ff2-6808d4a2e4e9")
+		)
+		(pin "1"
+			(uuid "1d87031b-2b33-410e-82ca-9e09b91423bb")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 248.92 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b130530-d6d2-4948-a3ac-fb07a3e1469d")
+		(property "Reference" "R7"
+			(at 251.46 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 251.46 106.6799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 247.142 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 248.92 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 248.92 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 248.92 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4110805f-805f-4d7a-a8cf-49187dc60c43")
+		)
+		(pin "1"
+			(uuid "f461fe52-3111-449a-9c03-9f7a4cf92085")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 21.59 185.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6866dfa3-c469-46c8-b3e8-9684858d5b19")
+		(property "Reference" "H1"
+			(at 24.13 184.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 24.13 186.6899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 21.59 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 21.59 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 21.59 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 21.59 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(instances
 			(project ""
 				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
-					(reference "J1")
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 43.18 185.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76593ad7-7541-4d6a-95d2-4c2f9eed4c38")
+		(property "Reference" "H2"
+			(at 45.72 184.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 45.72 186.6899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 43.18 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 43.18 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 43.18 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 43.18 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 261.62 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83f568a3-17a1-44eb-abd9-4c4976026ed9")
+		(property "Reference" "R4"
+			(at 264.16 60.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 264.16 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 259.842 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 261.62 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 261.62 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 261.62 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c645c866-bebf-4061-af0f-6046362a6ea9")
+		)
+		(pin "1"
+			(uuid "35b17b8e-af06-4d7d-9214-9a0a89b326ad")
+		)
+		(instances
+			(project ""
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 250.19 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8abc6665-3a3b-4125-b20a-9a9b4b264686")
+		(property "Reference" "R3"
+			(at 252.73 60.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 252.73 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 248.412 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 250.19 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 250.19 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 250.19 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "59bb256c-9483-4d6c-af21-67b18f4799f9")
+		)
+		(pin "1"
+			(uuid "ce936393-f910-4e6c-b9aa-9121a2b43822")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 237.49 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9eb27ded-b3f0-49a3-aa63-0e11323b326c")
+		(property "Reference" "R6"
+			(at 240.03 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 240.03 106.6799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 235.712 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 237.49 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 237.49 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 237.49 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "871c2fb3-1ed6-471d-ac37-0f487c8945a5")
+		)
+		(pin "1"
+			(uuid "937a1e26-5a82-4fc7-9ada-2193dac71593")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 85.09 185.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0c5f29e-9cfd-47e7-a452-db860866e624")
+		(property "Reference" "H4"
+			(at 87.63 184.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 87.63 186.6899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 85.09 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 85.09 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 85.09 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 85.09 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 227.33 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b834caf6-063b-4541-9b6e-8c45fcbc48b4")
+		(property "Reference" "R1"
+			(at 229.87 60.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 229.87 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 225.552 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 227.33 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 227.33 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 227.33 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "076778ec-70ab-4168-8ff3-d3c2c1662451")
+		)
+		(pin "1"
+			(uuid "dfc089be-dc19-41e4-ba71-de839cca5397")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9e9a37f-78d9-4ea9-9666-a80976c839ac")
+		(property "Reference" "R9"
+			(at 228.6 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 224.282 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "365c6dd5-7c2e-457a-8d7b-374d400204c5")
+		)
+		(pin "1"
+			(uuid "ae2b8ff4-6f33-4111-b93e-c3d8287f6eb7")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 105.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccad0c32-3f2d-437f-88b8-48d4f7e3791c")
+		(property "Reference" "R5"
+			(at 228.6 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 106.6799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 224.282 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 226.06 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 226.06 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9fcf6e31-2cfc-4334-ad7c-b5d5008a942b")
+		)
+		(pin "1"
+			(uuid "9f3ff847-8373-41ea-9764-07bd71450d88")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 248.92 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d38c443a-76a7-4ab7-bf03-dee948efbdff")
+		(property "Reference" "R11"
+			(at 251.46 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 251.46 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 247.142 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 248.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 248.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 248.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "da9dc7e9-bd8f-4a95-8f37-d0a8ab4e4e7c")
+		)
+		(pin "1"
+			(uuid "83647bb0-2cc4-431d-9861-55e4ba1e2246")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.76 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec61a968-cd7e-44b7-870e-ce284b22192a")
+		(property "Reference" "R2"
+			(at 241.3 60.9599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 241.3 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 236.982 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 238.76 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 238.76 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 238.76 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2c98b7b2-05ed-494a-a2a8-1f578d738a36")
+		)
+		(pin "1"
+			(uuid "cbbd9081-6875-441f-a93c-e4a314e04954")
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 64.77 185.42 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f72052e9-d79b-4023-a68a-21c658278e12")
+		(property "Reference" "H3"
+			(at 67.31 184.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 67.31 186.6899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 64.77 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 64.77 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 64.77 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "0"
+			(at 64.77 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(reference "H3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(sheet
-		(at 230.505 50.165)
+		(at 227.33 39.37)
 		(size 31.75 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -768,7 +2520,7 @@
 		)
 		(uuid "36551184-c9d2-4898-b2ad-d421b2d4ab21")
 		(property "Sheetname" "Multiplexer"
-			(at 230.505 49.4534 0)
+			(at 227.33 38.6584 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -777,7 +2529,7 @@
 			)
 		)
 		(property "Sheetfile" "multiplexer.kicad_sch"
-			(at 230.505 62.1796 0)
+			(at 227.33 51.3846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -786,7 +2538,7 @@
 			)
 		)
 		(pin "3V3" input
-			(at 262.255 52.705 0)
+			(at 259.08 44.45 0)
 			(uuid "de85d4e3-d2cc-459f-93e2-ee3c9bc628af")
 			(effects
 				(font
@@ -796,7 +2548,7 @@
 			)
 		)
 		(pin "12V" input
-			(at 262.255 55.245 0)
+			(at 259.08 41.91 0)
 			(uuid "1779be14-b174-408f-8fcb-04b1a2b7490f")
 			(effects
 				(font
@@ -806,7 +2558,7 @@
 			)
 		)
 		(pin "ADDR{A0,A1,A2,A3}" input
-			(at 230.505 56.515 180)
+			(at 227.33 49.53 180)
 			(uuid "b5c4fe6d-6110-49af-bb2e-d4dbca548a01")
 			(effects
 				(font
@@ -816,7 +2568,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 262.255 57.785 0)
+			(at 259.08 46.99 0)
 			(uuid "549bb4f4-643a-436c-becd-168e7e778ac4")
 			(effects
 				(font
@@ -826,7 +2578,7 @@
 			)
 		)
 		(pin "~{RESET}" input
-			(at 230.505 59.69 180)
+			(at 227.33 45.72 180)
 			(uuid "78daf48e-1c6d-4acb-afb6-1af0d1e18d4e")
 			(effects
 				(font
@@ -835,8 +2587,8 @@
 				(justify left)
 			)
 		)
-		(pin "I2C{SDA, SCL}" bidirectional
-			(at 230.505 53.34 180)
+		(pin "I2C{I2C}" bidirectional
+			(at 227.33 41.91 180)
 			(uuid "b806bced-d8b5-436a-8803-d6e355c711d4")
 			(effects
 				(font
@@ -854,212 +2606,8 @@
 		)
 	)
 	(sheet
-		(at 231.14 69.85)
-		(size 31.75 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "54cc7043-14f4-4040-9573-59e4283e4a11")
-		(property "Sheetname" "Multiplexer1"
-			(at 231.14 69.1384 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "multiplexer.kicad_sch"
-			(at 231.14 81.8646 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V3" input
-			(at 262.89 72.39 0)
-			(uuid "9e3819f2-d76f-40ff-8b88-6c614a8cc370")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "12V" input
-			(at 262.89 74.93 0)
-			(uuid "63bf8479-ba2f-4b41-b4cf-965efc384cf3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADDR{A0,A1,A2,A3}" input
-			(at 231.14 76.2 180)
-			(uuid "e11c10a8-4f09-4f67-9bed-66234cfe8039")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GND" input
-			(at 262.89 77.47 0)
-			(uuid "2e2428c3-5048-4582-9a10-7fda94919230")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{RESET}" input
-			(at 231.14 79.375 180)
-			(uuid "fe58135a-a929-49ac-b8f8-a017201b9419")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "I2C{SDA, SCL}" bidirectional
-			(at 231.14 73.025 180)
-			(uuid "d3759c0f-82f0-4e8b-8aa9-15a13993fb92")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "canplexer"
-				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
-					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 231.14 87.63)
-		(size 31.75 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "592735fa-42d9-4723-85c1-568e95261c19")
-		(property "Sheetname" "Multiplexer2"
-			(at 231.14 86.9184 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "multiplexer.kicad_sch"
-			(at 231.14 99.6446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V3" input
-			(at 262.89 90.17 0)
-			(uuid "5047134d-fb9b-4af1-806e-f8f708bb3605")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "12V" input
-			(at 262.89 92.71 0)
-			(uuid "0507b7a1-54a9-4c98-b300-4df5fb163217")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ADDR{A0,A1,A2,A3}" input
-			(at 231.14 93.98 180)
-			(uuid "8289f2f8-ca90-4500-aa36-31cf948643b4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "GND" input
-			(at 262.89 95.25 0)
-			(uuid "c4e07b47-0aa6-4383-9d56-f5e1b45cccb2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{RESET}" input
-			(at 231.14 97.155 180)
-			(uuid "3e7491a6-d5fd-4819-9783-03cba245c034")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "I2C{SDA, SCL}" bidirectional
-			(at 231.14 90.805 180)
-			(uuid "41eac49a-914e-4bcb-8bec-22f896fc6fa9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "canplexer"
-				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 27.305 25.4)
-		(size 23.495 15.24)
+		(at 57.15 72.39)
+		(size 22.86 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1074,7 +2622,7 @@
 		)
 		(uuid "85020b51-963d-4983-bc8a-720465d3b0b9")
 		(property "Sheetname" "Power"
-			(at 27.305 24.6884 0)
+			(at 57.15 71.6784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1083,7 +2631,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 27.305 41.2246 0)
+			(at 57.15 88.2146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1092,7 +2640,7 @@
 			)
 		)
 		(pin "3V3" output
-			(at 50.8 33.02 0)
+			(at 80.01 80.01 0)
 			(uuid "5cd159c8-42b7-4d00-9e03-7479ef7717c9")
 			(effects
 				(font
@@ -1102,7 +2650,7 @@
 			)
 		)
 		(pin "12V" output
-			(at 50.8 30.48 0)
+			(at 80.01 77.47 0)
 			(uuid "1136fb8a-e34d-44e0-a664-de664341b3ef")
 			(effects
 				(font
@@ -1112,7 +2660,7 @@
 			)
 		)
 		(pin "GND" output
-			(at 50.8 35.56 0)
+			(at 80.01 82.55 0)
 			(uuid "08ff9413-05a5-4dca-81c3-5596df5febf5")
 			(effects
 				(font
@@ -1130,8 +2678,110 @@
 		)
 	)
 	(sheet
-		(at 116.84 59.69)
-		(size 52.07 12.7)
+		(at 226.06 83.82)
+		(size 31.75 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9dd34889-d878-4b01-be03-425e15c541b9")
+		(property "Sheetname" "Multiplexer1"
+			(at 226.06 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "multiplexer.kicad_sch"
+			(at 226.06 95.8346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 257.81 88.9 0)
+			(uuid "cda02683-d7e2-412e-9fa3-d8328bc75d38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" input
+			(at 257.81 86.36 0)
+			(uuid "7bb09331-7ac6-46b4-9e99-18a102af378d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR{A0,A1,A2,A3}" input
+			(at 226.06 93.98 180)
+			(uuid "d976495c-16d5-46fd-9e59-9b77050907ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 257.81 91.44 0)
+			(uuid "31fef55f-a42b-4e22-88fc-544aae0d60aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 226.06 90.17 180)
+			(uuid "6d93874a-e19c-4f17-aa2d-2320a5bf73e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C{I2C}" bidirectional
+			(at 226.06 86.36 180)
+			(uuid "839e06d8-0a39-487d-874c-02f0fadedec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 121.92 74.93)
+		(size 33.02 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1146,7 +2796,7 @@
 		)
 		(uuid "c7268a28-6ff8-4e27-84ed-ca68df0f970f")
 		(property "Sheetname" "MCU"
-			(at 116.84 58.9784 0)
+			(at 121.92 74.2184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1155,7 +2805,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 116.84 72.9746 0)
+			(at 121.92 116.1546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1164,17 +2814,291 @@
 			)
 		)
 		(property "Field2" ""
-			(at 116.84 59.69 0)
+			(at 121.92 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(pin "CAN_TRANS_FAULT" input
+			(at 121.92 110.49 180)
+			(uuid "ebf7ba1c-139c-46c2-8260-cafb6bb10957")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN{CAN}" bidirectional
+			(at 121.92 105.41 180)
+			(uuid "6e93855c-e00a-4f8a-a158-529cc197396c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C{I2C}" bidirectional
+			(at 154.94 85.09 0)
+			(uuid "c47ddadf-e5b0-4a6c-a677-d83dd8dc3f9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{MULTIPLEXER_RESET}" output
+			(at 154.94 92.71 0)
+			(uuid "408aa556-5917-45e1-b267-a0e11404512e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3" input
+			(at 121.92 78.74 180)
+			(uuid "95bd4b54-9227-4623-ab61-869630fb9ae5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 121.92 81.28 180)
+			(uuid "dfe37ad9-318d-4ec9-9590-e45b6a7c154e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_TRANS_SILENT" output
+			(at 121.92 107.95 180)
+			(uuid "20e50f61-beba-48bb-a8b6-7b8dc19d89a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "canplexer"
 				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 127)
+		(size 31.75 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "de45c70f-540b-443c-aa2f-009642529e8a")
+		(property "Sheetname" "Multiplexer2"
+			(at 226.06 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "multiplexer.kicad_sch"
+			(at 226.06 139.0146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 257.81 132.08 0)
+			(uuid "3cc877e5-c5ca-4dec-b342-aac345e1f83e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" input
+			(at 257.81 129.54 0)
+			(uuid "375df9c0-2ca7-4c48-8e05-ae46bf9d021e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR{A0,A1,A2,A3}" input
+			(at 226.06 137.16 180)
+			(uuid "b812dceb-55c9-4139-8d8d-beb0562b7f4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 257.81 134.62 0)
+			(uuid "10d20b12-7669-4e8a-ad53-d7e09a00d8b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 226.06 133.35 180)
+			(uuid "e991f500-5c14-4118-a4a9-859f967f9642")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C{I2C}" bidirectional
+			(at 226.06 129.54 180)
+			(uuid "60ebef8e-b722-478d-98ae-953e2b8b2f58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 102.87)
+		(size 22.86 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f5709e12-3328-4790-a942-a05dc4f2fb44")
+		(property "Sheetname" "CAN"
+			(at 58.42 102.1584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 58.42 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3" input
+			(at 58.42 106.68 180)
+			(uuid "df49aa6f-5551-46bd-8d0a-1390af10be57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "12V_CAN" output
+			(at 58.42 104.14 180)
+			(uuid "0c81ca8f-ac53-4fc9-8cdd-3b28a1c50777")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT" output
+			(at 81.28 114.3 0)
+			(uuid "5e9aea2e-af04-4ea6-b46f-8760157ffb9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 58.42 109.22 180)
+			(uuid "111adc94-c5b2-488e-82e2-7f8f85dbae26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SILENT" input
+			(at 81.28 111.76 0)
+			(uuid "6ebda53e-65e1-4e90-895c-2126d0ca1a24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN{CAN}" input
+			(at 81.28 105.41 0)
+			(uuid "de3e62ff-9594-47a8-858f-5096724b8781")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "canplexer"
+				(path "/1646b5e8-10a0-4b08-8dc1-93ac17df8498"
+					(page "7")
 				)
 			)
 		)

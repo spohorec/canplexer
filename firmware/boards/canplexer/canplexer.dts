@@ -1,0 +1,121 @@
+/dts-v1/;
+#include <st/f0/stm32f072Xb.dtsi> // from zephyr
+#include <st/f0/stm32f072c(8-b)tx-pinctrl.dtsi> // from hal_stm32
+
+
+// I2C2 for multiplexers
+// USART1 for comms
+// USB
+// SWD
+// 2 LEDS on 38 and 39
+// TPs x3
+// 3 GPIOS
+// 8Mhz clock in
+
+
+//TODO
+// * add i2c device https://github.com/search?q=repo%3Azephyrproject-rtos%2Fzephyr%20TLC59108&type=code
+// * follow instructions for custom GPIO? https://blog.golioth.io/zephyr-for-hardware-engineers-gpio/
+
+/ {
+    model = "Canplexer v1.0";
+    compatible = "canplexer";
+
+    chosen {
+        zephyr,console = &usart1;
+        zephyr,shell-uart = &usart1;
+        zephyr,sram = &sram0;
+        zephyr,flash = &flash0;
+        zephyr,canbus = &can1;
+    };
+
+    leds: leds {
+        compatible = "gpio-leds";
+
+        led1: led_1 {
+            gpios = <&gpioa 15 GPIO_ACTIVE_HIGH>;
+            label = "User LED1";
+        };
+
+        led2: led_2 {
+            gpios = <&gpioa 3 GPIO_ACTIVE_HIGH>;
+            label = "User LED2";
+        };
+
+        tp1: tp1 {
+            gpios = <&gpiob 13 GPIO_ACTIVE_HIGH>;
+            label = "User TP1";
+        };
+
+        tp2: tp2 {
+            gpios = <&gpiob 14 GPIO_ACTIVE_HIGH>;
+            label = "User TP2";
+        };
+
+        tp3: tp3 {
+            gpios = <&gpiob 15 GPIO_ACTIVE_HIGH>;
+            label = "User TP3";
+        };
+    };
+
+    aliases {
+        led1 = &led1;
+        led2 = &led2;
+        tp1 = &tp1;
+        tp2 = &tp2;
+        tp3 = &tp3;
+    };
+};
+
+
+&clk_lsi {
+    status = "okay";
+};
+
+&clk_hse {
+    hse-bypass; //TODO check for typos
+    clock-frequency = <DT_FREQ_M(8)>;
+    status = "okay";
+};
+
+&pll {
+    status = "okay";
+    clocks = <&clk_hse>;
+    prediv= <1>;
+    mul = <6>; // 48 Mhz
+
+};
+
+&rcc {
+    clocks = <&pll>;
+    clock-frequency = <DT_FREQ_M(48)>;
+    ahb-prescaler = <1>;
+    apb-prescaler = <1>;
+};
+
+&usart1 {
+    pinctrl-0 = <&usart1_tx_pb6 &usart1_rx_pb7>; // tx rx
+    pinctrl-names = "default";
+    current-speed = <115200>;
+    status = "okay";
+
+};
+
+&i2c2 {
+    pinctrl-0 = <&i2c2_scl_pb10 &i2c2_sda_pb11>; // scl sda
+    pinctrl-names = "default";
+    status = "okay";
+    clock-frequency = <I2C_BITRATE_FAST>;
+};
+
+&can1 {
+    pinctrl-0 = <&can_rx_pb8 &can_tx_pb9>; //rx tx
+    pinctrl-names = "default";
+    status = "okay";
+};
+
+zephyr_udc0: &usb {
+    pinctrl-0 = <&usb_dm_pa11 &usb_dp_pa12>; // dm dp
+    pinctrl-names = "default";
+    status = "okay";
+};

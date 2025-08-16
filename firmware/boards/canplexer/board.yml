@@ -1,0 +1,6 @@
+board:
+  name: canplexer
+  full_name: canplexer
+  vendor: st
+  socs:
+    - name: stm32f072xb

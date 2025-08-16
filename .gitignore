@@ -4,4 +4,7 @@ fp-info-cache
 *backups
 *#*
 *.swp
-.venv
+.venv/
+.west/
+build/
+firmware/dependencies

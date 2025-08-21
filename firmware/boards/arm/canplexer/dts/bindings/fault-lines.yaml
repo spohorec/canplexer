@@ -1,0 +1,13 @@
+description: GPIO pins for fault input
+compatible: "fault-lines"
+
+child-binding:
+  description: GPIO pin used for input
+  properties:
+    gpios:
+     type: phandle-array
+     required: true
+    label:
+      type: string
+      description: |
+        Human readable string describing device and line properties

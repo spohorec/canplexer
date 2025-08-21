@@ -1,0 +1,8 @@
+description: GPIO attached to TCAN337 silent pin
+compatible: "tcan337-silent"
+properties:
+  gpios:
+    type: phandle-array
+    required: true
+    description: |
+      The GPIO connected to TCAN337 silent pin

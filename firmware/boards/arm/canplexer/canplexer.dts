@@ -2,28 +2,14 @@
 #include <st/f0/stm32f072Xb.dtsi> // from zephyr
 #include <st/f0/stm32f072c(8-b)tx-pinctrl.dtsi> // from hal_stm32
 
-
-// I2C2 for multiplexers
-// USART1 for comms
-// USB
-// SWD
-// 2 LEDS on 38 and 39
-// TPs x3
-// 3 GPIOS
-// 8Mhz clock in
-
-
-//TODO
-// * add i2c device https://github.com/search?q=repo%3Azephyrproject-rtos%2Fzephyr%20TLC59108&type=code
-// * follow instructions for custom GPIO? https://blog.golioth.io/zephyr-for-hardware-engineers-gpio/
-
 / {
     model = "Canplexer v1.0";
     compatible = "canplexer";
 
     chosen {
-        zephyr,console = &usart1;
-        zephyr,shell-uart = &usart1;
+        //zephyr,console = &cdc_acm_uart0;
+        //zephyr,console = &usart1;
+        //zephyr,shell-uart = &usart1;
         zephyr,sram = &sram0;
         zephyr,flash = &flash0;
         zephyr,canbus = &can1;
@@ -31,7 +17,6 @@
 
     leds: leds {
         compatible = "gpio-leds";
-
         led1: led_1 {
             gpios = <&gpioa 15 GPIO_ACTIVE_HIGH>;
             label = "User LED1";
@@ -42,6 +27,10 @@
             label = "User LED2";
         };
 
+    };
+
+    tps: tps {
+        compatible = "test-points";
         tp1: tp1 {
             gpios = <&gpiob 13 GPIO_ACTIVE_HIGH>;
             label = "User TP1";
@@ -56,6 +45,27 @@
             gpios = <&gpiob 15 GPIO_ACTIVE_HIGH>;
             label = "User TP3";
         };
+    };
+
+    fault_lines: fault_lines {
+        compatible = "fault-lines";
+        tcan337_fault: tcan337_fault {
+            gpios = <&gpiob 5 GPIO_ACTIVE_HIGH>;
+            label = "Active-high fault pin for TCN337";
+        };
+    };
+
+    reset_lines: reset_lines {
+        compatible = "reset-lines";
+        tlc59108_nreset: tlc59108_nreset {
+            gpios = <&gpiob 12 GPIO_ACTIVE_LOW>;
+            label = "Active-low reset line for all three tlc59108 devices";
+        };
+    };
+
+    tcan337_silent: tcan337_silent {
+        compatible = "tcan337-silent";
+        gpios = <&gpiob 4 GPIO_ACTIVE_HIGH>;
     };
 
     aliases {
@@ -73,7 +83,7 @@
 };
 
 &clk_hse {
-    hse-bypass; //TODO check for typos
+    hse-bypass; // Flags HSE input as osc and not crystal
     clock-frequency = <DT_FREQ_M(8)>;
     status = "okay";
 };
@@ -90,7 +100,7 @@
     clocks = <&pll>;
     clock-frequency = <DT_FREQ_M(48)>;
     ahb-prescaler = <1>;
-    apb-prescaler = <1>;
+    apb1-prescaler = <1>;
 };
 
 &usart1 {
@@ -101,11 +111,29 @@
 
 };
 
+// 80 82 84
 &i2c2 {
     pinctrl-0 = <&i2c2_scl_pb10 &i2c2_sda_pb11>; // scl sda
     pinctrl-names = "default";
     status = "okay";
-    clock-frequency = <I2C_BITRATE_FAST>;
+    clock-frequency = <I2C_BITRATE_STANDARD>;
+
+    // TLC59108 LED Low-Side Drivers
+    tlc59108_0: tlc59108@40 {
+        reg = <0x40>;
+        compatible = "ti,tlc59108";
+        zephyr,deferred-init;
+    };
+    tlc59108_1: tlc59108@41 {
+        reg = <0x41>;
+        compatible = "ti,tlc59108";
+        zephyr,deferred-init;
+    };
+    tlc59108_2: tlc59108@42 {
+        reg = <0x42>;
+        compatible = "ti,tlc59108";
+        zephyr,deferred-init;
+    };
 };
 
 &can1 {
@@ -118,4 +146,8 @@ zephyr_udc0: &usb {
     pinctrl-0 = <&usb_dm_pa11 &usb_dp_pa12>; // dm dp
     pinctrl-names = "default";
     status = "okay";
+    cdc_acm_uart0: cdc_acm_uart0 {
+        compatible = "zephyr,cdc-acm-uart";
+        label = "CDC_ACM_0";
+    };
 };

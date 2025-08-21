@@ -1,0 +1,13 @@
+description: GPIO pins for testpoints
+compatible: "test-points"
+
+child-binding:
+  description: GPIO pin attached to testpoint 
+  properties:
+    gpios:
+     type: phandle-array
+     required: true
+    label:
+      type: string
+      description: |
+        Human readable string

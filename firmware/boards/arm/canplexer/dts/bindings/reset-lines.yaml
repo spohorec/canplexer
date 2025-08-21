@@ -1,0 +1,13 @@
+description: GPIO pins to reset devices on board
+compatible: "reset-lines"
+
+child-binding:
+  description: GPIO pin attached to reset line
+  properties:
+    gpios:
+     type: phandle-array
+     required: true
+    label:
+      type: string
+      description: |
+        Human readable string describing the device and line information

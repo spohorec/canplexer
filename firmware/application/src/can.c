@@ -25,12 +25,13 @@ int can_setup(void)
         return -1;
     }
 
+    /*
     ret = can_set_mode(can_device, CAN_MODE_LOOPBACK);
     if (ret != 0) {
         printf("Failed to set CAN mode.\n");
         return -1;
     }
-
+*/
     ret = can_start(can_device);
     if (ret != 0) {
         printf("Error starting CAN controller: %d\n", ret);

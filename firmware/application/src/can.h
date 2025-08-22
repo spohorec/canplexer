@@ -5,7 +5,7 @@
 #include <zephyr/kernel.h>
 
 #define CMD_HELLO_DLC 0
-#define CMD_SET_OUTPUTS_DLC 3
+#define CMD_SET_OUTPUTS_DLC 1
 #define CAN_MSG_DATA_MAX_LEN 3
 
 enum id_command_code {

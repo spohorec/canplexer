@@ -8,8 +8,8 @@
 
     chosen {
         //zephyr,console = &cdc_acm_uart0;
-        //zephyr,console = &usart1;
-        //zephyr,shell-uart = &usart1;
+        zephyr,console = &usart1;
+        zephyr,shell-uart = &usart1;
         zephyr,sram = &sram0;
         zephyr,flash = &flash0;
         zephyr,canbus = &can1;
@@ -23,7 +23,7 @@
         };
 
         led2: led_2 {
-            gpios = <&gpioa 3 GPIO_ACTIVE_HIGH>;
+            gpios = <&gpiob 3 GPIO_ACTIVE_HIGH>;
             label = "User LED2";
         };
 
@@ -106,7 +106,8 @@
 &usart1 {
     pinctrl-0 = <&usart1_tx_pb6 &usart1_rx_pb7>; // tx rx
     pinctrl-names = "default";
-    current-speed = <115200>;
+    current-speed = <9600>;
+    //current-speed = <115200>;
     status = "okay";
 
 };

@@ -4,4 +4,4 @@ list(APPEND BOARD_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/../)
 find_package(Zephyr)
 project(canplexer)
 
-target_sources(app PRIVATE src/main.c src/can.c src/output-ctrl.c src/sample_usbd_init.c)
+target_sources(app PRIVATE src/main.c src/can.c src/output-ctrl.c src/serial.c src/timer.c src/commands.c)
